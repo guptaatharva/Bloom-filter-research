@@ -1,0 +1,162 @@
+[
+  {
+    "target_fp": 0.01,
+    "filter": "Standard Bloom Filter",
+    "memory_kb": 11.700439453125,
+    "actual_fp_rate": 0.011,
+    "add_time_ms": 95.97492218017578,
+    "query_time_ms": 15.960693359375
+  },
+  {
+    "target_fp": 0.01,
+    "filter": "Power of Two Bloom Filter",
+    "memory_kb": 11.700439453125,
+    "actual_fp_rate": 0.0382,
+    "add_time_ms": 211.95602416992188,
+    "query_time_ms": 111.20223999023438
+  },
+  {
+    "target_fp": 0.01,
+    "filter": "Cross-Checking Bloom Filter",
+    "memory_kb": 40.3846435546875,
+    "actual_fp_rate": 0.0,
+    "add_time_ms": 365.28897285461426,
+    "query_time_ms": 22.585153579711914
+  },
+  {
+    "target_fp": 0.01,
+    "filter": "Adaptive Bloom Filter",
+    "memory_kb": 11.700439453125,
+    "actual_fp_rate": 0.011,
+    "add_time_ms": 145.33400535583496,
+    "query_time_ms": 14.77956771850586
+  },
+  {
+    "target_fp": 0.02,
+    "filter": "Standard Bloom Filter",
+    "memory_kb": 9.9393310546875,
+    "actual_fp_rate": 0.0192,
+    "add_time_ms": 78.93228530883789,
+    "query_time_ms": 16.10875129699707
+  },
+  {
+    "target_fp": 0.02,
+    "filter": "Power of Two Bloom Filter",
+    "memory_kb": 9.9393310546875,
+    "actual_fp_rate": 0.0726,
+    "add_time_ms": 178.8351535797119,
+    "query_time_ms": 91.64309501647949
+  },
+  {
+    "target_fp": 0.02,
+    "filter": "Cross-Checking Bloom Filter",
+    "memory_kb": 35.101318359375,
+    "actual_fp_rate": 0.0,
+    "add_time_ms": 317.6090717315674,
+    "query_time_ms": 22.740840911865234
+  },
+  {
+    "target_fp": 0.02,
+    "filter": "Adaptive Bloom Filter",
+    "memory_kb": 9.9393310546875,
+    "actual_fp_rate": 0.0192,
+    "add_time_ms": 122.59435653686523,
+    "query_time_ms": 14.821767807006836
+  },
+  {
+    "target_fp": 0.05,
+    "filter": "Standard Bloom Filter",
+    "memory_kb": 7.611328125,
+    "actual_fp_rate": 0.0512,
+    "add_time_ms": 62.84523010253906,
+    "query_time_ms": 14.748096466064453
+  },
+  {
+    "target_fp": 0.05,
+    "filter": "Power of Two Bloom Filter",
+    "memory_kb": 7.611328125,
+    "actual_fp_rate": 0.14,
+    "add_time_ms": 143.0492401123047,
+    "query_time_ms": 74.99337196350098
+  },
+  {
+    "target_fp": 0.05,
+    "filter": "Cross-Checking Bloom Filter",
+    "memory_kb": 28.1173095703125,
+    "actual_fp_rate": 0.0,
+    "add_time_ms": 262.4685764312744,
+    "query_time_ms": 22.153139114379883
+  },
+  {
+    "target_fp": 0.05,
+    "filter": "Adaptive Bloom Filter",
+    "memory_kb": 7.611328125,
+    "actual_fp_rate": 0.0512,
+    "add_time_ms": 96.93741798400879,
+    "query_time_ms": 14.751911163330078
+  },
+  {
+    "target_fp": 0.1,
+    "filter": "Standard Bloom Filter",
+    "memory_kb": 5.8502197265625,
+    "actual_fp_rate": 0.098,
+    "add_time_ms": 47.50180244445801,
+    "query_time_ms": 13.833284378051758
+  },
+  {
+    "target_fp": 0.1,
+    "filter": "Power of Two Bloom Filter",
+    "memory_kb": 5.8502197265625,
+    "actual_fp_rate": 0.26,
+    "add_time_ms": 112.36429214477539,
+    "query_time_ms": 58.49814414978027
+  },
+  {
+    "target_fp": 0.1,
+    "filter": "Cross-Checking Bloom Filter",
+    "memory_kb": 22.833984375,
+    "actual_fp_rate": 0.0002,
+    "add_time_ms": 210.13355255126953,
+    "query_time_ms": 23.186206817626953
+  },
+  {
+    "target_fp": 0.1,
+    "filter": "Adaptive Bloom Filter",
+    "memory_kb": 5.8502197265625,
+    "actual_fp_rate": 0.098,
+    "add_time_ms": 73.94623756408691,
+    "query_time_ms": 14.274120330810547
+  },
+  {
+    "target_fp": 0.2,
+    "filter": "Standard Bloom Filter",
+    "memory_kb": 4.089111328125,
+    "actual_fp_rate": 0.2048,
+    "add_time_ms": 32.416582107543945,
+    "query_time_ms": 11.942625045776367
+  },
+  {
+    "target_fp": 0.2,
+    "filter": "Power of Two Bloom Filter",
+    "memory_kb": 4.089111328125,
+    "actual_fp_rate": 0.4668,
+    "add_time_ms": 81.14409446716309,
+    "query_time_ms": 42.566776275634766
+  },
+  {
+    "target_fp": 0.2,
+    "filter": "Cross-Checking Bloom Filter",
+    "memory_kb": 17.5506591796875,
+    "actual_fp_rate": 0.0006,
+    "add_time_ms": 159.86967086791992,
+    "query_time_ms": 21.993637084960938
+  },
+  {
+    "target_fp": 0.2,
+    "filter": "Adaptive Bloom Filter",
+    "memory_kb": 4.089111328125,
+    "actual_fp_rate": 0.2048,
+    "add_time_ms": 52.17289924621582,
+    "query_time_ms": 14.429092407226562
+  }
+]

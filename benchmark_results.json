@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Standard Bloom Filter",
+    "add_time": 0.05477786064147949,
+    "query_time": 0.0050241947174072266,
+    "memory_kb": 7.611328125,
+    "false_positives": 97,
+    "fp_rate": 0.0485,
+    "occupancy": 0.4725109058249936
+  },
+  {
+    "name": "Power of Two Bloom Filter",
+    "add_time": 0.1838381290435791,
+    "query_time": 0.03784346580505371,
+    "memory_kb": 7.611328125,
+    "false_positives": 301,
+    "fp_rate": 0.1505,
+    "occupancy": 0.5284032589171157
+  },
+  {
+    "name": "Cross-Checking Bloom Filter",
+    "add_time": 0.3356630802154541,
+    "query_time": 0.007113456726074219,
+    "memory_kb": 28.1173095703125,
+    "false_positives": 0,
+    "fp_rate": 0.0,
+    "occupancy": 0.4789167610935282
+  },
+  {
+    "name": "Adaptive Bloom Filter",
+    "add_time": 0.12392592430114746,
+    "query_time": 0.00890207290649414,
+    "memory_kb": 7.611328125,
+    "false_positives": 97,
+    "fp_rate": 0.0485,
+    "occupancy": 0.4725109058249936
+  }
+]

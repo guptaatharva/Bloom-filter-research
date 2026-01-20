@@ -1,0 +1,110 @@
+[
+  {
+    "pattern": "random",
+    "filter": "Standard Bloom Filter",
+    "add_time_ms": 64.6049976348877,
+    "query_time_ms": 5.902528762817383,
+    "memory_kb": 7.611328125,
+    "fp_rate": 0.0495,
+    "false_positives": 99
+  },
+  {
+    "pattern": "random",
+    "filter": "Power of Two Bloom Filter",
+    "add_time_ms": 149.28650856018066,
+    "query_time_ms": 29.730558395385742,
+    "memory_kb": 7.611328125,
+    "fp_rate": 0.1465,
+    "false_positives": 293
+  },
+  {
+    "pattern": "random",
+    "filter": "Cross-Checking Bloom Filter",
+    "add_time_ms": 264.2478942871094,
+    "query_time_ms": 8.84246826171875,
+    "memory_kb": 28.1173095703125,
+    "fp_rate": 0.0,
+    "false_positives": 0
+  },
+  {
+    "pattern": "random",
+    "filter": "Adaptive Bloom Filter",
+    "add_time_ms": 99.95436668395996,
+    "query_time_ms": 5.916118621826172,
+    "memory_kb": 7.611328125,
+    "fp_rate": 0.0495,
+    "false_positives": 99
+  },
+  {
+    "pattern": "sequential",
+    "filter": "Standard Bloom Filter",
+    "add_time_ms": 65.16075134277344,
+    "query_time_ms": 6.080389022827148,
+    "memory_kb": 7.611328125,
+    "fp_rate": 0.0445,
+    "false_positives": 89
+  },
+  {
+    "pattern": "sequential",
+    "filter": "Power of Two Bloom Filter",
+    "add_time_ms": 148.31304550170898,
+    "query_time_ms": 29.476642608642578,
+    "memory_kb": 7.611328125,
+    "fp_rate": 0.1565,
+    "false_positives": 313
+  },
+  {
+    "pattern": "sequential",
+    "filter": "Cross-Checking Bloom Filter",
+    "add_time_ms": 272.005558013916,
+    "query_time_ms": 8.969783782958984,
+    "memory_kb": 28.1173095703125,
+    "fp_rate": 0.0,
+    "false_positives": 0
+  },
+  {
+    "pattern": "sequential",
+    "filter": "Adaptive Bloom Filter",
+    "add_time_ms": 98.21748733520508,
+    "query_time_ms": 5.821704864501953,
+    "memory_kb": 7.611328125,
+    "fp_rate": 0.0445,
+    "false_positives": 89
+  },
+  {
+    "pattern": "skewed",
+    "filter": "Standard Bloom Filter",
+    "add_time_ms": 63.629150390625,
+    "query_time_ms": 3.6134719848632812,
+    "memory_kb": 7.611328125,
+    "fp_rate": 0.0,
+    "false_positives": 0
+  },
+  {
+    "pattern": "skewed",
+    "filter": "Power of Two Bloom Filter",
+    "add_time_ms": 144.24729347229004,
+    "query_time_ms": 29.098033905029297,
+    "memory_kb": 7.611328125,
+    "fp_rate": 0.0,
+    "false_positives": 0
+  },
+  {
+    "pattern": "skewed",
+    "filter": "Cross-Checking Bloom Filter",
+    "add_time_ms": 252.69126892089844,
+    "query_time_ms": 6.024837493896484,
+    "memory_kb": 28.1173095703125,
+    "fp_rate": 0.0,
+    "false_positives": 0
+  },
+  {
+    "pattern": "skewed",
+    "filter": "Adaptive Bloom Filter",
+    "add_time_ms": 97.14794158935547,
+    "query_time_ms": 3.448486328125,
+    "memory_kb": 7.611328125,
+    "fp_rate": 0.0,
+    "false_positives": 0
+  }
+]

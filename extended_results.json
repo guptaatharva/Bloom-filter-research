@@ -1,0 +1,182 @@
+[
+  {
+    "dataset_size": 1000,
+    "filter": "Standard Bloom Filter",
+    "add_time_ms": 6.951332092285156,
+    "query_time_ms": 0.5781650543212891,
+    "memory_kb": 0.7611083984375,
+    "fp_rate": 0.05,
+    "false_positives": 10
+  },
+  {
+    "dataset_size": 1000,
+    "filter": "Power of Two Bloom Filter",
+    "add_time_ms": 14.337778091430664,
+    "query_time_ms": 3.0825138092041016,
+    "memory_kb": 0.7611083984375,
+    "fp_rate": 0.18,
+    "false_positives": 36
+  },
+  {
+    "dataset_size": 1000,
+    "filter": "Cross-Checking Bloom Filter",
+    "add_time_ms": 27.3745059967041,
+    "query_time_ms": 0.8666515350341797,
+    "memory_kb": 2.8114013671875,
+    "fp_rate": 0.0,
+    "false_positives": 0
+  },
+  {
+    "dataset_size": 1000,
+    "filter": "Adaptive Bloom Filter",
+    "add_time_ms": 7.453441619873047,
+    "query_time_ms": 0.5652904510498047,
+    "memory_kb": 0.7611083984375,
+    "fp_rate": 0.05,
+    "false_positives": 10
+  },
+  {
+    "dataset_size": 5000,
+    "filter": "Standard Bloom Filter",
+    "add_time_ms": 33.039093017578125,
+    "query_time_ms": 3.239154815673828,
+    "memory_kb": 3.8056640625,
+    "fp_rate": 0.054,
+    "false_positives": 54
+  },
+  {
+    "dataset_size": 5000,
+    "filter": "Power of Two Bloom Filter",
+    "add_time_ms": 75.78516006469727,
+    "query_time_ms": 15.87677001953125,
+    "memory_kb": 3.8056640625,
+    "fp_rate": 0.164,
+    "false_positives": 164
+  },
+  {
+    "dataset_size": 5000,
+    "filter": "Cross-Checking Bloom Filter",
+    "add_time_ms": 144.1023349761963,
+    "query_time_ms": 4.638433456420898,
+    "memory_kb": 14.0584716796875,
+    "fp_rate": 0.0,
+    "false_positives": 0
+  },
+  {
+    "dataset_size": 5000,
+    "filter": "Adaptive Bloom Filter",
+    "add_time_ms": 41.19420051574707,
+    "query_time_ms": 3.1175613403320312,
+    "memory_kb": 3.8056640625,
+    "fp_rate": 0.054,
+    "false_positives": 54
+  },
+  {
+    "dataset_size": 10000,
+    "filter": "Standard Bloom Filter",
+    "add_time_ms": 66.65706634521484,
+    "query_time_ms": 6.104946136474609,
+    "memory_kb": 7.611328125,
+    "fp_rate": 0.0535,
+    "false_positives": 107
+  },
+  {
+    "dataset_size": 10000,
+    "filter": "Power of Two Bloom Filter",
+    "add_time_ms": 151.5522003173828,
+    "query_time_ms": 31.101703643798828,
+    "memory_kb": 7.611328125,
+    "fp_rate": 0.15,
+    "false_positives": 300
+  },
+  {
+    "dataset_size": 10000,
+    "filter": "Cross-Checking Bloom Filter",
+    "add_time_ms": 275.0272750854492,
+    "query_time_ms": 9.196996688842773,
+    "memory_kb": 28.1173095703125,
+    "fp_rate": 0.0,
+    "false_positives": 0
+  },
+  {
+    "dataset_size": 10000,
+    "filter": "Adaptive Bloom Filter",
+    "add_time_ms": 98.57606887817383,
+    "query_time_ms": 6.064176559448242,
+    "memory_kb": 7.611328125,
+    "fp_rate": 0.0535,
+    "false_positives": 107
+  },
+  {
+    "dataset_size": 50000,
+    "filter": "Standard Bloom Filter",
+    "add_time_ms": 338.9246463775635,
+    "query_time_ms": 31.96096420288086,
+    "memory_kb": 38.0567626953125,
+    "fp_rate": 0.0521,
+    "false_positives": 521
+  },
+  {
+    "dataset_size": 50000,
+    "filter": "Power of Two Bloom Filter",
+    "add_time_ms": 811.5975856781006,
+    "query_time_ms": 155.17449378967285,
+    "memory_kb": 38.0567626953125,
+    "fp_rate": 0.1451,
+    "false_positives": 1451
+  },
+  {
+    "dataset_size": 50000,
+    "filter": "Cross-Checking Bloom Filter",
+    "add_time_ms": 1347.6428985595703,
+    "query_time_ms": 46.5092658996582,
+    "memory_kb": 140.5865478515625,
+    "fp_rate": 0.0,
+    "false_positives": 0
+  },
+  {
+    "dataset_size": 50000,
+    "filter": "Adaptive Bloom Filter",
+    "add_time_ms": 1208.2135677337646,
+    "query_time_ms": 31.707286834716797,
+    "memory_kb": 38.0567626953125,
+    "fp_rate": 0.0521,
+    "false_positives": 521
+  },
+  {
+    "dataset_size": 100000,
+    "filter": "Standard Bloom Filter",
+    "add_time_ms": 698.0512142181396,
+    "query_time_ms": 97.381591796875,
+    "memory_kb": 76.113525390625,
+    "fp_rate": 0.0499,
+    "false_positives": 998
+  },
+  {
+    "dataset_size": 100000,
+    "filter": "Power of Two Bloom Filter",
+    "add_time_ms": 1612.20121383667,
+    "query_time_ms": 301.654577255249,
+    "memory_kb": 76.113525390625,
+    "fp_rate": 0.14405,
+    "false_positives": 2881
+  },
+  {
+    "dataset_size": 100000,
+    "filter": "Cross-Checking Bloom Filter",
+    "add_time_ms": 2659.7986221313477,
+    "query_time_ms": 89.66684341430664,
+    "memory_kb": 281.1734619140625,
+    "fp_rate": 0.0,
+    "false_positives": 0
+  },
+  {
+    "dataset_size": 100000,
+    "filter": "Adaptive Bloom Filter",
+    "add_time_ms": 4107.8081130981445,
+    "query_time_ms": 60.38808822631836,
+    "memory_kb": 76.113525390625,
+    "fp_rate": 0.0499,
+    "false_positives": 998
+  }
+]
